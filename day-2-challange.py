@@ -131,4 +131,20 @@ def myfunction() :
     return True    #return a bool function
 print(myfunction()) 
 
+--------------------------------------------------------------------------------------------------------------------
+#series in pandas 
+import pandas as pd
+data = pd.Series([100 , 299 , 3888 , 377777, 763822, 78 , 8932])
+print(data)  
+
+
+#dataframes 
+datas = {
+    'names' :["raguuu ","apoorva" , "suresj"],
+    'ages' :[67 , 8 , 9 ],
+    'places' : ["ilanjiii ", "sengottai" , "tenkasi"]
+}
+
+df = pd.DataFrame(datas)
+print(df)
 
